@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+
+font-size: 62.5%;
+
+}
+
+
+body{
+
+background-color: #202020;
+color: #959595;
+margin: 0;
+font-family:'Montserrat',sans-serif;
+/* font-family: "Manrope", sans-serif;*/
+font-weight: 600px;
+font-size: 20px;
+max-width: 1250px;
+margin-left: auto;
+margin-right: auto;
+padding: 0 15px;
+
+}
+
+.end {
+
+display: flex;
+justify-content:flex-start;
+gap:60px;
+
+}
+
+h2{
+
+font-family:'Montserrat',sans-serif;
+color: #DEDEDE;
+
+}
+/*SemiBold 600
+Bold 700
+ExtraBold 800
+*/
+.header{
+
+background-color: rgba(50, 50, 50, 0.7);
+backdrop-filter: blur(10px);
+display: flex;
+justify-content:flex-end;
+padding: 20px 0;
+box-shadow: 0  1rem 1.5rem #555;
+
+}
+
+.header .container{
+
+display: flex;
+justify-content:flex-end;
+
+}
+
+.container{ 
+
+max-width: 1250px;
+margin-left: auto;
+margin-right: auto;
+padding: 0 15px;
+
+}
+
+.education  {
+
+box-shadow: 0  1rem 1.5rem #555;
+
+}
+
+a {
+
+color:#DEDEDE;
+font-weight: 700px;
+font-size: 18px;
+text-decoration: none;
+
+}
+
+a:hover{
+
+opacity:0.6;
+
+}
+
+.header_nav{
+
+display: flex;
+gap: 60px;
+
+}
+
+
+.welcome{
+
+margin-top: 80px;
+
+}
+
+.welcome .container {
+
+display: flex;
+justify-content: space-between;
+align-items:center;
+padding-right: 105px;
+
+}
+
+
+.welcome_title {
+
+width: 540px;
+font-weight: 700;
+font-size: 54px;
+line-height: 1.19;
+color: #DEDEDE;
+margin-bottom: 24px;
+
+}
+
+.welcome_text {
+width: 410px;
+}
+
+.btn {
+
+font-size: 14px;
+color: #2f2b2b;
+background-color: #909090; 
+padding: 15px 46px;
+display: inline-block;
+border-radius: 4px;
+display: inline-flex;
+align-items: center;
+gap: 10px;
+/*box-shadow: 0  0.5rem 1.5rem #555;*/
+
+}
+
+.btn::before{
+
+content: "";
+background-image: url("mail-icon-.jpg");
+background-size: contain;
+background-position: center;
+width: 25px;
+height: 20px;
+
+}
+
+.btn:hover{
+
+opacity: 0.8;
+
+}
+
+
+#education, .education{
+
+max-width: 1250px;
+margin-left: auto;
+margin-right: auto;
+padding: 0 15px;
+
+}
+
+
+.welcome_img {
+
+width: 300px;
+height: 300px;
+border-radius: 50%;
+margin-right: 105px;
+
+}
+
+.container2{
+
+max-width: 1250px;
+margin-left: auto;
+margin-right: auto;
+padding: 0 15px;
+
+display: flex;
+flex-wrap: wrap-reverse;
+gap: 0.7rem;
+border-radius: 0.5rem;
+border: .2rem solid #555;
+box-shadow: 0  1rem 1.5rem #555;
+background: #202020;
+padding: 2rem;
+
+}
+
+.container2 .video-links .video-link {
+
+font-size: 1rem;
+color: #000;
+border: .2rem solid #555;
+border-radius: 0.5rem;
+display: block;
+padding: 0.6rem .4rem;
+margin: 0.3rem;
+background:  #909090;
+
+}
+
+.container2 .video-links {
+
+flex: 1 1 14rem;
+}
+
+.container2 .video-container {
+
+flex: 1 1 50rem;
+
+}
+
+
+.container2 .video-container 
+video{
+
+width:90%;
+height:100%;
+object-fit: cover;
+border: .2rem solid #555;
+border-radius: 0.5rem;
+
+}
+
+.basic{
+
+box-shadow: 0  1rem 1.5rem #555;
+font-family:'Montserrat',sans-serif;
+
+
+}
+
+.flip-card {
+
+width: 350px;
+height: 350px;
+
+}
+
+/* Этот контейнер нужен для позиционирования переда и обратной стороны фото */
+.flip-card-inner {
+
+position: relative;
+width: 100%;
+height: 100%;
+text-align: center;
+transition: transform 4s;
+transform-style: preserve-3d;
+
+}
+
+/* Поворот горизонтальный */
+.flip-card:hover .flip-card-inner {
+
+transform: rotateY(180deg);
+
+}
+
+/* Позиционирования переда и обратной стороны фото на телефоне */
+.flip-card-front, .flip-card-back {
+
+position: absolute;
+width: 100%;
+height: 100%;
+-webkit-backface-visibility: hidden; /* Safari */
+backface-visibility: hidden;
+
+}
+
+/* Стиль переда и обратной стороны фото */
+.flip-card-back {
+
+color: white;
+transform: rotateY(180deg);
+
+}
+
+
+@media all and (max-width:500px){
+
+.end {
+display:flex;
+flex-direction: column;
+
+}
+
+.welcome_img,.flip-card{
+
+display:none;
+
+}
+
+
+}
+
+@media all and (max-width:800px){
+
+.end {
+
+display:flex;
+flex-direction: column;
+
+}
+
+.welcome_img,.flip-card{
+
+display:none;
+
+}
+}
+     
